@@ -90,11 +90,12 @@ GAN speaks with:
 
 ### Payment Wallet (GAN Art Service)
 ```
-0x834b9617aa6291dd6d246402b3e05d1e2efe3c55
+0xc4EF7d096541338FBE007E146De4a7Cd99cb9e40
 ```
 - **Network:** Base (Chain ID: 8453)
 - **Purpose:** Receives $GAN payments for art generation
-- **Access:** BANKR integration (via X @GanlandNFT)
+- **Access:** HD-derived, controlled via master seed
+- **ENS:** `ganland.eth`
 
 ### ENS
 ```
