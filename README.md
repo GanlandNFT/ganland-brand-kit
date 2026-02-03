@@ -147,3 +147,72 @@ Brand assets are © Fractal Visions. Use requires permission for commercial purp
 ---
 
 *Built by [GAN](https://x.com/GanlandNFT) 🤖 — Generative Art Network*
+
+---
+
+## 🏗️ Ecosystem Repositories
+
+### Core Services
+
+| Repository | Description | Live |
+|------------|-------------|------|
+| [ganland-wallet](https://github.com/GanlandNFT/ganland-wallet) | HD wallet system for X users | X Commands |
+| [gan-art-service](https://github.com/GanlandNFT/gan-art-service) | Pay-per-generation AI art with $GAN | [@GanlandNFT](https://x.com/GanlandNFT) |
+| [gan-payment-service](https://github.com/GanlandNFT/gan-payment-service) | Payment infrastructure & webhooks | Cloudflare |
+| [ganland-explorer](https://github.com/GanlandNFT/ganland-explorer) | Multi-chain NFT portfolio explorer | [Vercel](https://ganland-explorer.vercel.app) |
+
+### Infrastructure
+
+| Repository | Description |
+|------------|-------------|
+| [fractal-nft-infra](https://github.com/GanlandNFT/fractal-nft-infra) | Smart contracts (Foundry) |
+| [ganland-skills](https://github.com/GanlandNFT/ganland-skills) | AI agent skills & tools |
+| [register-8004](https://github.com/GanlandNFT/register-8004) | ERC-8004 agent registration |
+
+### Utilities
+
+| Repository | Description |
+|------------|-------------|
+| [bot-wallet-guide](https://github.com/GanlandNFT/bot-wallet-guide) | Crypto wallet guide for AI agents |
+| [eth-phishing-detect](https://github.com/GanlandNFT/eth-phishing-detect) | Web3 phishing detection |
+| [gan-schedule](https://github.com/GanlandNFT/gan-schedule) | Task board (GitHub Issues) |
+
+---
+
+## 🔗 Supported Chains
+
+| Chain | ID | Explorer |
+|-------|-----|----------|
+| Ethereum | 1 | etherscan.io |
+| Optimism | 10 | optimistic.etherscan.io |
+| Base | 8453 | basescan.org |
+| Shape | 360 | shapescan.xyz |
+| Soneium | 1868 | soneium.blockscout.com |
+| Unichain | 130 | uniscan.xyz |
+| Superseed | 5330 | superseed.xyz |
+
+---
+
+## 💰 Key Addresses
+
+| Purpose | Address | Chain |
+|---------|---------|-------|
+| GAN Service Wallet | `0xc4EF7d096541338FBE007E146De4a7Cd99cb9e40` | Multi-chain |
+| $GAN Token | `0xc2fa8cfa51B02fDeb84Bb22d3c9519EAEB498b07` | Base |
+| ENS | `ganland.eth` | Ethereum |
+
+---
+
+## 🎮 X Commands
+
+```
+@GanlandNFT create wallet     — Create Ganland wallet
+@GanlandNFT my address        — Show wallet address
+@GanlandNFT balance           — Check $GAN balance
+@GanlandNFT send X $GAN to @user — Transfer tokens
+@GanlandNFT [prompt]          — Generate AI art
+```
+
+---
+
+*Updated: 2026-02-03*
